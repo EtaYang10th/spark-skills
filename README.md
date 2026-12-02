@@ -11,8 +11,8 @@
   <a href="https://arxiv.org/pdf/2605.09192">
     <img src="https://img.shields.io/badge/Paper-PDF-1a56db.svg" alt="Paper PDF"/>
   </a>
-  <a href="https://etayang10th.github.io/spark.github.io/">
-    <img src="https://img.shields.io/badge/Blog-spark.github.io-1a56db?logo=github&logoColor=white" alt="SPARK blog"/>
+  <a href="https://etayang10th.github.io/spark-blog/">
+    <img src="https://img.shields.io/badge/Blog-spark--blog-1a56db?logo=github&logoColor=white" alt="SPARK blog"/>
   </a>
   <a href="https://github.com/EtaYang10th/spark-skills">
     <img src="https://img.shields.io/badge/Code-GitHub-24292e?logo=github&logoColor=white" alt="SPARK code"/>
@@ -20,7 +20,7 @@
   <a href="https://huggingface.co/datasets/EtaYang10th/SPARK_PDI_Trajectory">
     <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-SPARK__PDI__Trajectory-FFD21E?labelColor=1f1300" alt="Hugging Face Dataset"/>
   </a>
-  <a href="https://etayang10th.github.io/m3-bench.github.io/">
+  <a href="https://etayang10th.github.io/m3-bench-blog/">
     <img src="https://img.shields.io/badge/Sibling-M³--Bench-7c3aed?logo=github&logoColor=white" alt="M3-Bench blog"/>
   </a>
   <a href="https://arxiv.org/abs/2606.11435">
@@ -31,11 +31,11 @@
 <p align="center">
   <b>Paper:</b> <a href="https://arxiv.org/abs/2605.09192">arXiv:2605.09192</a> · <a href="https://arxiv.org/pdf/2605.09192">PDF</a>
   <br/>
-  🔗 <b>Project page / Blog:</b> <a href="https://etayang10th.github.io/spark.github.io/">https://etayang10th.github.io/spark.github.io/</a>
+  🔗 <b>Project page / Blog:</b> <a href="https://etayang10th.github.io/spark-blog/">https://etayang10th.github.io/spark-blog/</a>
   <br/>
   🤗 <b>Dataset:</b> <a href="https://huggingface.co/datasets/EtaYang10th/SPARK_PDI_Trajectory">huggingface.co/datasets/EtaYang10th/SPARK_PDI_Trajectory</a>
   <br/>
-  🧪 <b>Sibling project — M³-Bench:</b> <a href="https://etayang10th.github.io/m3-bench.github.io/">https://etayang10th.github.io/m3-bench.github.io/</a> · <a href="https://github.com/EtaYang10th/Open-M3-Bench">code</a> · <a href="https://arxiv.org/abs/2511.17729">arXiv 2511.17729</a>
+  🧪 <b>Sibling project — M³-Bench:</b> <a href="https://etayang10th.github.io/m3-bench-blog/">https://etayang10th.github.io/m3-bench-blog/</a> · <a href="https://github.com/EtaYang10th/Open-M3-Bench">code</a> · <a href="https://arxiv.org/abs/2511.17729">arXiv 2511.17729</a>
   <br/>
   📚 <b>Related survey:</b> <a href="https://arxiv.org/abs/2606.11435">Agent Skill Evaluation and Evolution: Frameworks and Benchmarks</a> · <a href="https://arxiv.org/abs/2606.11435">arXiv 2606.11435</a>
 </p>

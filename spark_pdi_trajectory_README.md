@@ -29,7 +29,7 @@ documents produced by the SPARK skill-generation pipeline. It is the primary dat
 **Posterior Distillation Index (PDI)** — a trajectory-level score that measures whether a distilled skill is
 grounded in posterior execution evidence rather than stale prior plans.
 
-- 📄 Paper / blog: https://etayang10th.github.io/spark.github.io/
+- 📄 Paper / blog: https://etayang10th.github.io/spark-blog/
 - 💻 Code: https://github.com/EtaYang10th/spark-skills
 
 ## What's inside
