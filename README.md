@@ -5,6 +5,7 @@
 > *Structured Pipelines for Autonomous Runnable tasKs and sKill generation*
 
 <p align="center">
+  <img src="https://img.shields.io/badge/ICLR-2027%20Accepted-2e7d32.svg" alt="ICLR 2027 Accepted"/>
   <a href="https://arxiv.org/abs/2605.09192">
     <img src="https://img.shields.io/badge/arXiv-2605.09192-b31b1b.svg" alt="arXiv:2605.09192"/>
   </a>
@@ -29,6 +30,8 @@
 </p>
 
 <p align="center">
+  🎉 <b>Accepted to ICLR 2027.</b>
+  <br/>
   <b>Paper:</b> <a href="https://arxiv.org/abs/2605.09192">arXiv:2605.09192</a> · <a href="https://arxiv.org/pdf/2605.09192">PDF</a>
   <br/>
   🔗 <b>Project page / Blog:</b> <a href="https://etayang10th.github.io/spark-blog/">https://etayang10th.github.io/spark-blog/</a>
